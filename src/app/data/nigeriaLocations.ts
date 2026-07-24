@@ -1,0 +1,67 @@
+export const NIGERIA_STATES: string[] = [
+  "Abia", "Adamawa", "Akwa Ibom", "Anambra", "Bauchi", "Bayelsa", "Benue",
+  "Borno", "Cross River", "Delta", "Ebonyi", "Edo", "Ekiti", "Enugu",
+  "FCT (Abuja)", "Gombe", "Imo", "Jigawa", "Kaduna", "Kano", "Katsina",
+  "Kebbi", "Kogi", "Kwara", "Lagos", "Nasarawa", "Niger", "Ogun", "Ondo",
+  "Osun", "Oyo", "Plateau", "Rivers", "Sokoto", "Taraba", "Yobe", "Zamfara",
+];
+
+export const NIGERIA_STATE_CITIES: Record<string, string[]> = {
+  "Abia": ["Umuahia", "Aba", "Ohafia", "Arochukwu"],
+  "Adamawa": ["Yola", "Mubi", "Jimeta", "Numan"],
+  "Akwa Ibom": ["Uyo", "Eket", "Ikot Ekpene", "Oron"],
+  "Anambra": ["Awka", "Onitsha", "Nnewi", "Ekwulobia"],
+  "Bauchi": ["Bauchi", "Azare", "Misau", "Jama'are"],
+  "Bayelsa": ["Yenagoa", "Ogbia", "Brass", "Sagbama"],
+  "Benue": ["Makurdi", "Gboko", "Otukpo", "Katsina-Ala"],
+  "Borno": ["Maiduguri", "Biu", "Gwoza", "Dikwa"],
+  "Cross River": ["Calabar", "Ikom", "Ugep", "Ogoja"],
+  "Delta": ["Asaba", "Warri", "Sapele", "Ughelli", "Agbor"],
+  "Ebonyi": ["Abakaliki", "Afikpo", "Onueke", "Ezza-Ohu"],
+  "Edo": ["Benin City", "Auchi", "Ekpoma", "Uromi"],
+  "Ekiti": ["Ado-Ekiti", "Ikere-Ekiti", "Emure-Ekiti", "Efon-Alaaye"],
+  "Enugu": ["Enugu", "Nsukka", "Agbani", "Awgu"],
+  "FCT (Abuja)": ["Abuja", "Gwagwalada", "Kuje", "Bwari", "Kubwa"],
+  "Gombe": ["Gombe", "Deba", "Kaltungo", "Billiri"],
+  "Imo": ["Owerri", "Orlu", "Okigwe", "Nnewi"],
+  "Jigawa": ["Dutse", "Hadejia", "Birnin Kudu", "Kazaure"],
+  "Kaduna": ["Kaduna", "Zaria", "Kafanchan", "Kagoro"],
+  "Kano": ["Kano", "Wudil", "Rano", "Gwarzo"],
+  "Katsina": ["Katsina", "Daura", "Funtua", "Malumfashi"],
+  "Kebbi": ["Birnin Kebbi", "Argungu", "Yauri", "Zuru"],
+  "Kogi": ["Lokoja", "Okene", "Kabba", "Idah"],
+  "Kwara": ["Ilorin", "Offa", "Omu-Aran", "Patigi"],
+  "Lagos": ["Lagos Island", "Victoria Island", "Ikeja", "Lekki", "Surulere", "Yaba", "Ajah", "Festac", "Badagry", "Ikorodu", "Epe"],
+  "Nasarawa": ["Lafia", "Keffi", "Akwanga", "Nasarawa"],
+  "Niger": ["Minna", "Bida", "Kontagora", "Suleja"],
+  "Ogun": ["Abeokuta", "Sagamu", "Ijebu-Ode", "Ota"],
+  "Ondo": ["Akure", "Ondo Town", "Owo", "Ore"],
+  "Osun": ["Osogbo", "Ile-Ife", "Ilesa", "Ede"],
+  "Oyo": ["Ibadan", "Ogbomosho", "Iseyin", "Oyo Town"],
+  "Plateau": ["Jos", "Bukuru", "Shendam", "Pankshin"],
+  "Rivers": ["Port Harcourt", "Obio-Akpor", "Bonny", "Eleme"],
+  "Sokoto": ["Sokoto", "Wurno", "Tambuwal", "Illela"],
+  "Taraba": ["Jalingo", "Wukari", "Bali", "Zing"],
+  "Yobe": ["Damaturu", "Potiskum", "Nguru", "Gashua"],
+  "Zamfara": ["Gusau", "Kaura Namoda", "Talata Mafara", "Shinkafi"],
+};
+
+export const ALL_CITIES: string[] = Object.entries(NIGERIA_STATE_CITIES).flatMap(
+  ([state, cities]) => cities.map((city) => `${city}, ${state}`)
+);
+
+export const TRADES = [
+  "Electrical",
+  "Plumbing",
+  "Masonry",
+  "Tiling",
+  "Construction",
+  "Solar Installation",
+  "Painting",
+  "Carpentry",
+  "Roofing",
+  "HVAC",
+  "Welding",
+  "Building Maintenance",
+  "General Repairs",
+];
