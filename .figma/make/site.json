@@ -1,0 +1,14 @@
+{
+  "title": "PROPHIX",
+  "description": "Find licensed electricians, plumbers, masons, tilers, and other skilled professionals—all background-checked, verified, and ready to get the job done right.",
+  "language": "en",
+  "robots": {
+    "index": true
+  },
+  "icons": {
+    "icon": "/favicon.png"
+  },
+  "openGraph": {
+    "image": "/og-image.png"
+  }
+}
